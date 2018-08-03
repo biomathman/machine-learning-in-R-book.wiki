@@ -2,5 +2,6 @@ Known typographical errors
 
 | Version | Page | Error or Correction | Fixed In |
 | ------- | ---- | --------------------| -------- |
-| 0.0.2516| 7 | jupyter should be lower case |
-| 0.0.2516| 14 | ignore terms \CODE{, extra }\\, and extra } in 2nd code block |
+| 0.0.2516| 7 | jupyter should be lower case | 0.0.2521 |
+| 0.0.2516| 14 | ignore terms \CODE{, extra }\\, and extra } in 2nd code block | 0.0.2521 |
+| 0.0.2516| 272 | index to row.names spelled as row.comes | 0.0.2521 |
