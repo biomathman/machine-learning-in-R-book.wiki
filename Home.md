@@ -9,6 +9,7 @@ Known typographical errors
 | 0.0.2565| 63 | Mid page, last line of list of equations, index 2p should be sub-scripted ||
 | 0.0.2565| 63 | Equation at bottom of page, vector C should be low case vector c||
 | 0.0.2565| 64 | second line of, expression in parenthesis (see equations 2 through ??) should be removed ||
+| 0.0.2565| 64 | second centered equation, final A should be A-transpose | |
 | 0.0.2516| 131 | Near top, third indented line, P(x) should be P(x&#124;k) |0.0.2522 |
 | 0.0.2516| 131 | extra backslash (\) before library should be ignored |0.0.2522|
 | 0.0.2516| 131 | footnote (3), but --> by |0.0.2522|
