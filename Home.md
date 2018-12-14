@@ -17,3 +17,4 @@ Known typographical errors
 | 0.0.2516| 131 | extra backslash (\) before library should be ignored |0.0.2522|
 | 0.0.2516| 131 | footnote (3), but --> by |0.0.2522|
 | 0.0.2516| 272 | index to row.names spelled as row.comes | 0.0.2521 |
+| 0.0.2565| 274 | second column row 4 index entry sofmax should be softmax ||
